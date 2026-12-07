@@ -1,354 +1,1231 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hpy Ghandhis</title>
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Hpy Ghandhis Community
+</title>
 
 <style>
+
 *{
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial,sans-serif;
+font-family:'Segoe UI',sans-serif;
+}
+
+html,
+body{
+width:100%;
+overflow-x:hidden;
 }
 
 body{
+
 min-height:100vh;
+
 display:flex;
 justify-content:center;
 align-items:center;
-padding:20px;
-background:#07111f;
-background-image:
-radial-gradient(circle at 15% 20%,#4338ca 0,transparent 35%),
-radial-gradient(circle at 85% 20%,#0891b2 0,transparent 35%);
+
+padding:12px;
+
+background:
+radial-gradient(circle at top left,#00c3ff55,transparent 35%),
+radial-gradient(circle at bottom right,#0099ff44,transparent 35%),
+#050816;
+
+color:white;
+
+}
+
+.container{
+width:100%;
+max-width:700px;
+margin:auto;
 }
 
 .card{
-width:420px;
-max-width:100%;
-padding:28px;
-border-radius:28px;
-background:rgba(255,255,255,.08);
-backdrop-filter:blur(18px);
-border:1px solid rgba(255,255,255,.15);
-color:#fff;
+
+width:100%;
+
+background:
+rgba(255,255,255,.08);
+
+backdrop-filter:
+blur(25px);
+
+-webkit-backdrop-filter:
+blur(25px);
+
+border:
+1px solid rgba(255,255,255,.1);
+
+border-radius:30px;
+
+padding:20px;
+
+overflow:hidden;
+
+text-align:center;
+
+box-shadow:
+0 0 30px rgba(0,180,255,.15);
+
 }
 
-.emoji-profile{
-display:flex;
-justify-content:center;
-align-items:center;
-font-size:110px;
-margin-bottom:10px;
+.avatar{
+font-size:70px;
 }
 
-.rgb{
-display:flex;
-justify-content:center;
-align-items:center;
-gap:8px;
-font-size:34px;
+.title{
+
+font-size:2rem;
+
 font-weight:800;
-white-space:nowrap;
-background:linear-gradient(
-90deg,
-#ffffff,
-#8fd3ff,
-#5ca8ff,
-#a56bff,
-#ffffff
-);
-background-size:350%;
--webkit-background-clip:text;
--webkit-text-fill-color:transparent;
-animation:shine 5s linear infinite;
-background-position:var(--rgb-pos,0%);
-filter:drop-shadow(0 0 6px rgba(92,168,255,.45));
+
+margin-top:10px;
+
+line-height:1.15;
+
 }
 
-@keyframes shine{
-from{
-background-position:0;
+.welcome{
+
+margin-top:18px;
+
+font-size:1.4rem;
+
+font-weight:800;
+
+line-height:1.3;
+
 }
-to{
+
+.bio{
+
+margin-top:10px;
+
+line-height:1.8;
+
+color:#d7f4ff;
+
+font-size:1rem;
+
+}
+
+.join-btn{
+
+width:100%;
+
+margin-top:20px;
+
+padding:18px;
+
+border:none;
+
+border-radius:20px;
+
+background:#09111f;
+
+color:white;
+
+cursor:pointer;
+
+font-size:1rem;
+
+font-weight:700;
+
+position:relative;
+
+overflow:hidden;
+
+z-index:1;
+
+}
+
+.join-btn::before{
+
+content:'';
+
+position:absolute;
+
+inset:-2px;
+
+border-radius:22px;
+
+z-index:-1;
+
+background:
+linear-gradient(
+90deg,
+#00ffff,
+#00aaff,
+#58dfff,
+#00ffff
+);
+
+background-size:300%;
+
+animation:borderMove 4s linear infinite;
+
+}
+
+@keyframes borderMove{
+
+100%{
 background-position:300%;
 }
+
 }
 
-.bio-rgb{
-text-align:center;
-font-size:clamp(18px,2.6vw,22px);
-font-weight:700;
-margin:10px 0 20px;
-display:flex;
-justify-content:center;
-align-items:center;
-gap:8px;
+.divider{
+
+height:1px;
+
+margin:22px 0;
+
+background:
+rgba(255,255,255,.1);
+
 }
 
-.bio-text{
-background:linear-gradient(
-90deg,
-#ffffff,
-#8fd3ff,
-#5ca8ff,
-#a56bff,
-#ffffff
-);
-background-size:350%;
-background-position:var(--rgb-pos,0%);
--webkit-background-clip:text;
--webkit-text-fill-color:transparent;
-animation:shine 5s linear infinite;
-}
+.stats{
 
-.bio-emoji{
-color:#fff;
--webkit-text-fill-color:initial;
-font-size:1em;
-}
+display:grid;
 
-.badge{
-width:22px;
-height:22px;
-margin-left:2px;
-flex:none;
-filter:drop-shadow(0 0 4px rgba(56,189,248,.7));
-}
+grid-template-columns:
+repeat(2,1fr);
 
-p{
-text-align:center;
-color:#ddd;
-margin:8px 0 20px;
-}
-
-.tabs{
-display:flex;
 gap:10px;
-}
 
-.tabs button{
-flex:1;
-padding:12px;
-border:0;
-border-radius:12px;
-background:#ffffff20;
-color:#fff;
-cursor:pointer;
-}
-
-.tabs .active{
-background:#3b82f6;
-}
-
-.list{
-margin-top:18px;
-}
-
-.item{
-display:flex;
-justify-content:space-between;
-align-items:center;
-text-decoration:none;
-color:#fff;
-background:rgba(255,255,255,.08);
-padding:16px;
-border-radius:16px;
-margin:10px 0;
-transition:.25s;
-}
-
-.item:hover{
-background:rgba(255,255,255,.12);
-}
-
-.rgb-link{
-background:linear-gradient(
-90deg,
-#ffffff,
-#8fd3ff,
-#5ca8ff,
-#a56bff,
-#ffffff
-);
-background-size:350%;
-background-position:var(--rgb-pos,0%);
--webkit-background-clip:text;
--webkit-text-fill-color:transparent;
-animation:shine 5s linear infinite;
-font-weight:700;
-}
-
-.item i{
-color:#fff;
-}
-
-.modal{
-position:fixed;
-inset:0;
-background:#0008;
-display:none;
-justify-content:center;
-align-items:center;
-z-index:999;
 }
 
 .box{
-background:#172334;
-padding:24px;
-border-radius:16px;
-width:320px;
+
+background:
+rgba(255,255,255,.06);
+
+padding:16px;
+
+border-radius:18px;
+
+}
+
+.number{
+
+font-size:1.8rem;
+
+font-weight:800;
+
+}
+
+.number.is-offline{
+  font-size:1.05rem;
+  letter-spacing:.08em;
+  color:#ff8585;
+}
+
+.dot.is-offline{
+  background:#ff6262;
+  box-shadow:0 0 10px #ff6262, 0 0 20px #ff6262;
+  animation:none;
+}
+
+.dot{
+
+width:12px;
+height:12px;
+
+display:inline-block;
+
+border-radius:50%;
+
+background:#00ff66;
+
+box-shadow:
+0 0 10px #00ff66,
+0 0 20px #00ff66;
+
+animation:blink 1.2s infinite;
+
+}
+
+@keyframes blink{
+
+50%{
+opacity:.35;
+transform:scale(.8);
+}
+
+}
+
+.info-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(2,1fr);
+
+gap:10px;
+
+margin-top:15px;
+
+}
+
+.info{
+
+background:
+rgba(255,255,255,.06);
+
+padding:16px;
+
+border-radius:18px;
+
+line-height:1.4;
+
+}
+
+.rank-card{
+
+grid-column:span 2;
+
+}
+
+.status{
+
+color:#6dff90;
+
+font-weight:bold;
+
+animation:pulse 1.5s infinite;
+
+}
+
+@keyframes pulse{
+
+50%{
+opacity:.45;
+}
+
+}
+
+.footer{
+
+margin-top:20px;
+
+font-size:.9rem;
+
+opacity:.8;
+
+}
+/* MODAL */
+
+.modal{
+
+display:none;
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:
+rgba(0,0,0,.82);
+
+justify-content:center;
+align-items:center;
+
+padding:20px;
+
+z-index:9999;
+
+}
+
+.modal-box{
+
+width:100%;
+
+max-width:360px;
+
+background:
+rgba(16,24,40,.95);
+
+padding:25px;
+
+border-radius:24px;
+
 text-align:center;
+
+border:
+1px solid rgba(255,255,255,.08);
+
 }
 
-.face{
-font-size:34px;
+.lock{
+
+font-size:60px;
+
+margin-bottom:10px;
+
 }
 
-.btn{
-margin-top:16px;
-padding:10px 18px;
-border:0;
+.reject{
+
+margin:10px 0;
+
+font-weight:800;
+
+color:#ff7272;
+
+}
+
+.buttons{
+
+display:flex;
+
+gap:10px;
+
+margin-top:15px;
+
+}
+
+.buttons button{
+
+flex:1;
+
+padding:12px;
+
+border:none;
+
 border-radius:10px;
-background:#3b82f6;
-color:#fff;
+
 cursor:pointer;
+
+font-size:15px;
+
 }
+
+.ok{
+
+background:#00aaff;
+
+color:white;
+
+}
+
+.cancel{
+
+background:#222;
+
+color:white;
+
+}
+
+.meme{
+
+margin-top:12px;
+
+min-height:24px;
+
+font-weight:bold;
+
+color:#ffd36a;
+
+}
+
+
+/* iPhone-inspired one-time welcome toast */
+.download-toast{
+  position:fixed;
+  top: max(14px, env(safe-area-inset-top));
+  left:50%;
+  width:min( calc(100% - 28px), 410px );
+  padding:14px 16px;
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  background:rgba(28,30,36,.88);
+  color:#fff;
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:22px;
+  box-shadow:0 12px 38px rgba(0,0,0,.38);
+  -webkit-backdrop-filter:blur(24px) saturate(1.5);
+  backdrop-filter:blur(24px) saturate(1.5);
+  z-index:10000;
+  pointer-events:none;
+  opacity:0;
+  pointer-events:none;
+  transform:translate(-50%,-145%);
+  transition:transform .55s cubic-bezier(.2,.85,.25,1),opacity .35s ease;
+}
+.download-toast.show{
+  opacity:1;
+  transform:translate(-50%,0);
+}
+.toast-icon{
+  width:40px;
+  height:40px;
+  flex:0 0 40px;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  font-size:21px;
+  background:linear-gradient(145deg,#363b49,#171b25);
+}
+.toast-copy{min-width:0;flex:1;text-align:left}
+.toast-topline{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  margin-bottom:4px;
+  font-size:12px;
+  color:#c7cbd4;
+  font-weight:700;
+  letter-spacing:.02em;
+}
+.toast-time{font-size:11px;color:#aeb4c0;font-weight:500}
+.toast-title{font-size:14px;font-weight:800;line-height:1.3}
+.toast-message{font-size:13px;line-height:1.45;color:#e2e5eb;margin-top:3px}
+@media(max-width:600px){
+  .download-toast{top:max(10px,env(safe-area-inset-top));padding:12px 14px;border-radius:19px}
+  .toast-title{font-size:13px}
+  .toast-message{font-size:12px}
+}
+
+/* MOBILE V3 */
+
+@media(max-width:600px){
+
+body{
+padding:10px;
+}
+
+.card{
+padding:16px;
+border-radius:22px;
+}
+
+.avatar{
+font-size:60px;
+}
+
+.title{
+font-size:1.8rem;
+}
+
+.welcome{
+font-size:1.15rem;
+}
+
+.bio{
+font-size:.95rem;
+line-height:1.6;
+}
+
+.number{
+font-size:1.35rem;
+}
+
+.box,
+.info{
+padding:14px;
+}
+
+.join-btn{
+padding:16px;
+font-size:.95rem;
+}
+
+.stats,
+.info-grid{
+gap:8px;
+}
+
+.rank-card{
+grid-column:span 2;
+}
+
+}
+
 </style>
+
+<style>
+*{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img{pointer-events:none;-webkit-user-drag:none}
+</style>
+<script>
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('dragstart',e=>e.preventDefault());
+document.addEventListener('copy',e=>e.preventDefault());
+document.addEventListener('cut',e=>e.preventDefault());
+document.addEventListener('paste',e=>e.preventDefault());
+document.addEventListener('keydown',e=>{
+ const k=e.key.toUpperCase();
+ if(k==='F12'||(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(k))||(e.ctrlKey&&['U','S','A','C','P'].includes(k))){
+  e.preventDefault();e.stopPropagation();
+ }
+});
+</script>
+
 </head>
 
 <body>
 
+<div class="download-toast" id="downloadToast" role="status" aria-live="polite">
+  <div class="toast-icon">📸</div>
+  <div class="toast-copy">
+    <div class="toast-topline">
+      <span>HPY GHANDHIS COMMUNITY</span>
+      <span class="toast-time">now</span>
+    </div>
+    <div class="toast-title">Caught You Checking We Out 👀</div>
+    <div class="toast-message">Bro Really Downloaded It? 💀 You’ve Been Found Out. 📸 You Are Now Officially Part Of This Community’s Story The Curious Part 😂</div>
+  </div>
+</div>
+
+<div class="container">
+
 <div class="card">
 
-<div class="emoji-profile">😎</div>
+<div class="avatar">
+😎
+</div>
 
-<div class="rgb">
-Hpy Ghandhis
+<div class="title">
+Hpy Ghandhis Community
+</div>
 
-<svg class="badge" viewBox="0 0 32 32" aria-hidden="true">
-<defs>
-<linearGradient id="vb" x1="0%" y1="0%" x2="100%" y2="100%">
-<stop offset="0%" stop-color="#38bdf8"/>
-<stop offset="100%" stop-color="#7c3aed"/>
-</linearGradient>
-</defs>
+<div class="welcome">
+👊 Welcome Bro And Bestie 😎
+</div>
 
-<circle cx="16" cy="16" r="14" fill="url(#vb)"/>
+<div class="bio">
+😎 Welcome To The Community
+<br>
+Most Handsome And Beautiful 😎
+</div>
 
-<path
-d="M10.8 16.4l3.2 3.2 7.2-7.2"
-fill="none"
-stroke="#fff"
-stroke-width="2.8"
-stroke-linecap="round"
-stroke-linejoin="round"/>
-</svg>
+<button
+class="join-btn"
+onclick="openModal()">
+
+Join To Community Besties
+
+</button>
+
+<div class="divider"></div>
+
+<div class="stats">
+
+<div class="box">
+
+<div
+id="members"
+class="number">
+
+947,283
 
 </div>
 
-<p class="bio-rgb">
-<span class="bio-emoji">👊</span>
-<span class="bio-text">Welcome Bro And Bestie</span>
-<span class="bio-emoji">😎</span>
+<div>
+👥 Members
+</div>
+
+</div>
+
+<div class="box">
+
+<div
+id="online"
+class="number">
+
+62,418
+
+</div>
+
+<div>
+
+<span class="dot"></span>
+
+Online
+
+</div>
+
+</div>
+
+</div>
+
+<div class="info-grid">
+
+<div class="info">
+
+<b>📈 Community Status</b>
+
+<div
+id="status"
+class="status">
+
+Very Active
+
+</div>
+
+</div>
+
+<div class="info">
+
+<b>🔥 Peak Today</b>
+
+<div id="peak">
+
+58,214
+
+</div>
+
+</div>
+
+<div class="info">
+
+<b>📅 Established</b>
+
+<div>
+2026
+</div>
+
+</div>
+
+<div class="info">
+
+<b>👀 Visitors</b>
+
+<div id="visitors">
+
+12,847
+
+</div>
+
+</div>
+
+<div class="info rank-card">
+
+<b>🏆 Community Rank</b>
+
+<div>
+#1 Community
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+© 2026 Hpy Ghandhis Community
+
+</div>
+
+</div>
+
+</div>
+
+<div
+class="modal"
+id="modal">
+
+<div class="modal-box">
+
+<div class="lock">
+🔒
+</div>
+
+<h2>
+Hpy Ghandhis Community
+</h2>
+
+<div class="reject">
+
+🚫 YOU ARE REJECTED 🚫
+
+</div>
+
+<p>
+
+Server Locked By
+<br>
+Admins And Moderators
+
 </p>
 
-<div class="tabs">
-<button class="active">Links</button>
-<button onclick="produk()">Product</button>
-</div>
+<div class="buttons">
 
-<div class="list">
+<button
+class="ok"
+onclick="closeModal()">
 
-<a class="item"
-href="https://hpyghandhisofficial.github.io/community/"
-target="_blank">
-<span class="rgb-link">Join To Community</span>
-<i class="fa-solid fa-chevron-right"></i>
-</a>
+OK
 
-<a class="item" href="#" onclick="err(event)">
-<span class="rgb-link">X / Twitter</span>
-<i class="fa-solid fa-chevron-right"></i>
-</a>
-
-<a class="item" href="#" onclick="err(event)">
-<span class="rgb-link">YouTube</span>
-<i class="fa-solid fa-chevron-right"></i>
-</a>
-
-<a class="item" href="#" onclick="err(event)">
-<span class="rgb-link">Instagram</span>
-<i class="fa-solid fa-chevron-right"></i>
-</a>
-
-<a class="item" href="#" onclick="err(event)">
-<span class="rgb-link">Threads</span>
-<i class="fa-solid fa-chevron-right"></i>
-</a>
-
-<a class="item" href="#" onclick="err(event)">
-<span class="rgb-link">TikTok</span>
-<i class="fa-solid fa-chevron-right"></i>
-</a>
-
-<a class="item" href="#" onclick="err(event)">
-<span class="rgb-link">Douyin</span>
-<i class="fa-solid fa-chevron-right"></i>
-</a>
-
-<a class="item" href="#" onclick="err(event)">
-<span class="rgb-link">Facebook</span>
-<i class="fa-solid fa-chevron-right"></i>
-</a>
-
-</div>
-
-</div>
-
-<div id="m" class="modal">
-<div class="box">
-<div class="face">¯\_(ツ)_/¯</div>
-<p id="msg"></p>
-<button class="btn" onclick="m.style.display='none'">
-Tutup
 </button>
-</div>
+
+<button
+class="cancel"
+onclick="showMeme()">
+
+Still Join
+
+</button>
+
 </div>
 
+<div
+id="meme"
+class="meme">
+
+</div>
+
+</div>
+
+</div>
 <script>
 
-const m=document.getElementById('m');
-const msg=document.getElementById('msg');
+// =========================
+// COMMUNITY STATISTICS
+// =========================
+// Online count changes gradually while the hosted page is open and online.
+// A reload restores the last saved values instead of resetting the counters.
+// When the page is offline (or opened as a local file), every statistic stays
+// frozen. Members, Peak Today and Visitors do not automatically increase.
+const isHosted = ['http:', 'https:'].includes(window.location.protocol);
+const statElements = {
+  members: document.getElementById('members'),
+  online: document.getElementById('online'),
+  peak: document.getElementById('peak'),
+  visitors: document.getElementById('visitors')
+};
 
-function err(e){
-e.preventDefault();
-msg.textContent='Sepertinya Ada Yang Salah Di Sini, Silakan Coba Lagi';
-m.style.display='flex';
+const initialStats = {
+  members: 947283,
+  online: 62418,
+  peak: 68214,
+  visitors: 12847
+};
+const statsStorageKey = 'hpyGhandhisCommunityStatsV2';
+const formatNumber = value => Math.round(value).toLocaleString('en-US');
+
+let savedStats = null;
+if (isHosted) {
+  try {
+    const raw = localStorage.getItem(statsStorageKey);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed && ['members', 'online', 'peak', 'visitors']
+        .every(key => Number.isFinite(parsed[key]))) {
+        savedStats = parsed;
+      }
+    }
+  } catch (_) {}
 }
 
-function produk(){
-msg.textContent='Saat Ini Produk Belum Tersedia Di Negara Anda, Silakan Coba Lagi';
-m.style.display='flex';
+let members = savedStats ? savedStats.members : initialStats.members;
+let online = savedStats ? savedStats.online : initialStats.online;
+let peakToday = savedStats ? savedStats.peak : initialStats.peak;
+let visitors = savedStats ? savedStats.visitors : initialStats.visitors;
+
+function saveStats() {
+  if (!isHosted) return;
+  try {
+    localStorage.setItem(statsStorageKey, JSON.stringify({
+      members, online, peak: peakToday, visitors
+    }));
+  } catch (_) {}
 }
 
-const saved=localStorage.getItem('rgbPos');
-
-if(saved){
-document.documentElement.style.setProperty('--rgb-pos',saved+'%');
+function isStatsOffline() {
+  // A downloaded HTML file (file://) is always treated as offline stats.
+  // Hosted pages use the browser's network status.
+  return window.location.protocol === 'file:' ||
+         !['http:', 'https:'].includes(window.location.protocol) ||
+         navigator.onLine === false;
 }
 
-let pos=parseFloat(saved||0);
+function renderStats() {
+  const statsAreOffline = isStatsOffline();
+  const values = {
+    members: members,
+    online: online,
+    peak: peakToday,
+    visitors: visitors
+  };
 
-setInterval(()=>{
-pos=(pos+1)%350;
-document.documentElement.style.setProperty('--rgb-pos',pos+'%');
-localStorage.setItem('rgbPos',pos);
-},80);
+  Object.entries(statElements).forEach(([key, element]) => {
+    element.textContent = statsAreOffline ? 'OFFLINE' : formatNumber(values[key]);
+    element.classList.toggle('is-offline', statsAreOffline);
+  });
+}
+
+// Small changes only: usually 1–3 people per update, occasionally 4–6.
+// The direction is chosen randomly each time, with a soft lower/upper limit.
+let onlineTimer = null;
+
+function scheduleNextOnlineChange() {
+  if (!isHosted || isStatsOffline() || document.hidden) return;
+
+  const delay = 2200 + Math.floor(Math.random() * 4801);
+  onlineTimer = setTimeout(updateOnlineCount, delay);
+}
+
+function updateOnlineCount() {
+  onlineTimer = null;
+  if (!isHosted || isStatsOffline() || document.hidden) return;
+
+  const occasionalSmallStep = Math.random() < 0.12;
+  const step = occasionalSmallStep
+    ? 4 + Math.floor(Math.random() * 3)
+    : 1 + Math.floor(Math.random() * 3);
+
+  const direction = Math.random() < 0.5 ? -1 : 1;
+  const lowerLimit = 10000;
+  const upperLimit = 150000;
+
+  if ((direction < 0 && online > lowerLimit) ||
+      (direction > 0 && online < upperLimit)) {
+    online += direction * step;
+  }
+
+  online = Math.max(lowerLimit, Math.min(upperLimit, online));
+  if (online > peakToday) peakToday = online;
+
+  renderStats();
+  saveStats();
+  scheduleNextOnlineChange();
+}
+
+function pauseOnlineChanges() {
+  if (onlineTimer !== null) {
+    clearTimeout(onlineTimer);
+    onlineTimer = null;
+  }
+}
+
+function resumeOnlineChanges() {
+  pauseOnlineChanges();
+  scheduleNextOnlineChange();
+}
+
+window.addEventListener('offline', () => {
+  pauseOnlineChanges();
+  renderStats();
+});
+window.addEventListener('online', () => {
+  renderStats();
+  resumeOnlineChanges();
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) pauseOnlineChanges();
+  else resumeOnlineChanges();
+});
+
+renderStats();
+saveStats();
+if (isHosted && !isStatsOffline() && !document.hidden) {
+  scheduleNextOnlineChange();
+}
+setInterval(() => {
+  if (isStatsOffline()) {
+    pauseOnlineChanges();
+    renderStats();
+  } else {
+    renderStats();
+    if (!document.hidden && onlineTimer === null) scheduleNextOnlineChange();
+  }
+}, 3000);
+
+// =========================
+// COMMUNITY STATUS
+// =========================
+
+function updateStatus(){
+
+const hour =
+new Date().getHours();
+
+let status =
+'Very Active';
+
+if(hour < 5){
+
+status =
+'Moderate Activity';
+
+}
+
+else if(hour < 11){
+
+status =
+'Growing Activity';
+
+}
+
+else if(hour < 15){
+
+status =
+'Peak Activity';
+
+}
+
+else if(hour < 19){
+
+status =
+'Active';
+
+}
+
+else{
+
+status =
+'Night Rush';
+
+}
+
+document
+.getElementById('status')
+.innerText =
+status;
+
+}
+
+updateStatus();
+
+// =========================
+// MODAL
+// =========================
+
+let joinCount = 0;
+
+
+function openModal(){
+
+joinCount++;
+
+document
+.getElementById('modal')
+.style.display='flex';
+
+if(joinCount === 5){
+
+document
+.getElementById('meme')
+.innerText =
+'🤨 Bro Is Still Trying?';
+
+}
+
+else if(joinCount === 10){
+
+document
+.getElementById('meme')
+.innerText =
+'🗿 The Server Is Still Locked';
+
+}
+
+else if(joinCount === 20){
+
+document
+.getElementById('meme')
+.innerText =
+'🏆 Achievement Unlocked: Professional Button Clicker';
+
+}
+
+}
+
+function closeModal(){
+
+document
+.getElementById('modal')
+.style.display='none';
+
+}
+
+function showMeme(){
+
+const memes=[
+
+'🤝 Your Request Has Been Ignored',
+
+'🗿 The Admins Said Nope',
+
+'🚪 Access Still Denied',
+
+'😎 Nice Attempt Bestie',
+
+'📨 Access Request Sent To Nobody',
+
+'🍕 Admins Are Busy Eating Pizza'
+
+];
+
+document
+.getElementById('meme')
+.innerText =
+
+memes[
+Math.floor(
+Math.random()*memes.length
+)
+];
+
+}
+
+// =========================
+// ONE-TIME iPHONE-STYLE TOAST
+// Appears 21 seconds after opening and stays visible for about 13 seconds.
+// The browser remembers that it has already appeared, so it will not repeat.
+(function setupOfflineOnlyToast() {
+  const toast = document.getElementById('downloadToast');
+  const shownKey = 'hpyGhandhisOfflineToastShownV2';
+  if (!toast) return;
+
+  let offlineToastTimer = null;
+  let hideToastTimer = null;
+
+  function hasAlreadyShown() {
+    try {
+      return localStorage.getItem(shownKey) === 'yes';
+    } catch (_) {
+      try {
+        return sessionStorage.getItem(shownKey) === 'yes';
+      } catch (_) {
+        return false;
+      }
+    }
+  }
+
+  function markAsShown() {
+    try {
+      localStorage.setItem(shownKey, 'yes');
+    } catch (_) {
+      try {
+        sessionStorage.setItem(shownKey, 'yes');
+      } catch (_) {}
+    }
+  }
+
+  function isOfflineForToast() {
+    return window.location.protocol === 'file:' ||
+           !['http:', 'https:'].includes(window.location.protocol) ||
+           navigator.onLine === false;
+  }
+
+  function cancelPendingToast() {
+    if (offlineToastTimer !== null) {
+      clearTimeout(offlineToastTimer);
+      offlineToastTimer = null;
+    }
+    if (hideToastTimer !== null) {
+      clearTimeout(hideToastTimer);
+      hideToastTimer = null;
+    }
+    toast.classList.remove('show');
+  }
+
+  function scheduleOfflineToast() {
+    if (!isOfflineForToast() || hasAlreadyShown() || offlineToastTimer !== null) return;
+
+    // Show only after the page has remained offline for 21 seconds.
+    offlineToastTimer = window.setTimeout(() => {
+      offlineToastTimer = null;
+      if (!isOfflineForToast() || hasAlreadyShown()) return;
+
+      toast.classList.add('show');
+      markAsShown();
+
+      // Keep the notification visible for 13 seconds.
+      hideToastTimer = window.setTimeout(() => {
+        toast.classList.remove('show');
+        hideToastTimer = null;
+      }, 13000);
+    }, 21000);
+  }
+
+  function handleConnectionChange() {
+    if (isOfflineForToast()) {
+      scheduleOfflineToast();
+    } else {
+      cancelPendingToast();
+    }
+  }
+
+  window.addEventListener('offline', handleConnectionChange);
+  window.addEventListener('online', handleConnectionChange);
+
+  // A downloaded file is treated as offline immediately; hosted pages
+  // show this notification only after the browser reports an offline state.
+  handleConnectionChange();
+})();
+
+// =========================
+// NEW RECORD
+// =========================
+
+function showRecord(){
+
+const record =
+document.createElement('div');
+
+record.innerText =
+'🔥 NEW RECORD!';
+
+record.style.position =
+'fixed';
+
+record.style.top =
+'20px';
+
+record.style.left =
+'50%';
+
+record.style.transform =
+'translateX(-50%)';
+
+record.style.padding =
+'12px 20px';
+
+record.style.borderRadius =
+'15px';
+
+record.style.background =
+'#ff6600';
+
+record.style.color =
+'#fff';
+
+record.style.fontWeight =
+'bold';
+
+record.style.zIndex =
+'99999';
+
+document.body.appendChild(record);
+
+setTimeout(()=>{
+
+record.remove();
+
+},2500);
+
+}
 
 </script>
 
