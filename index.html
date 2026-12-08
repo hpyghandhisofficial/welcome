@@ -1,53 +1,341 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090d19">
-<title>Under Maintenance | Hpy Ghandhis</title>
+<meta name="theme-color" content="#090b16">
+<meta name="description" content="Hpy Ghandhis — personal links and information.">
+<title>Hpy Ghandhis | Official Bio Link</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playwrite+AU+QLD:wght@400;500&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#fff;background:radial-gradient(ellipse at 15% 20%,#514b91 0%,transparent 45%),radial-gradient(ellipse at 85% 80%,#174f69 0%,transparent 45%),linear-gradient(135deg,#090d19,#151a2b 55%,#080d18);overflow:hidden}
-body:before,body:after{content:"";position:fixed;width:260px;height:260px;border-radius:50%;filter:blur(90px);opacity:.35;pointer-events:none}
-body:before{background:#8274ff;top:-100px;left:-90px}
-body:after{background:#32c9df;bottom:-120px;right:-90px}
-.panel{position:relative;width:100%;max-width:440px;padding:32px 27px 25px;border-radius:30px;border:1px solid rgba(255,255,255,.19);background:rgba(255,255,255,.085);backdrop-filter:blur(30px) saturate(160%);-webkit-backdrop-filter:blur(30px) saturate(160%);box-shadow:0 25px 80px rgba(0,0,0,.35),inset 0 1px 1px rgba(255,255,255,.22);animation:appear .8s ease both}
-@keyframes appear{from{opacity:0;transform:translateY(22px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
-.header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:35px}
-.system{display:flex;align-items:center;gap:11px;font-size:11px;font-weight:800;letter-spacing:1.7px}
-.icon{width:43px;height:43px;display:grid;place-items:center;font-size:21px;border-radius:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16)}
-.status{font-size:9px;font-weight:800;letter-spacing:.7px;padding:8px 10px;border-radius:30px;color:#ffd88b;border:1px solid rgba(255,204,115,.35);background:rgba(255,190,75,.10);white-space:nowrap}
-.emoji{font-size:48px;margin-bottom:18px}
-h1{font-size:clamp(30px,8vw,39px);font-weight:800;letter-spacing:-1.5px;line-height:1.12;margin-bottom:12px}
-h2{font-size:18px;font-weight:600;color:#d8dcf5;margin-bottom:17px}
-.description{color:rgba(235,239,255,.73);font-size:14px;line-height:1.85}
-.divider{height:1px;margin:27px 0 20px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent)}
-.back{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:#fff}
-.back-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:rgba(255,255,255,.12)}
-.thanks{margin-top:12px;color:rgba(235,239,255,.60);font-size:12px;line-height:1.7}
-.footer{text-align:center;margin-top:29px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.45);font-size:10px;letter-spacing:1px}
-@media(max-width:480px){body{padding:19px}.panel{padding:27px 22px 23px;border-radius:26px}.header{margin-bottom:30px}.system{font-size:9px;letter-spacing:1.2px}.status{font-size:8px;padding:7px 8px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+:root{color-scheme:dark;--bg:#090b16;--glass:rgba(255,255,255,.065);--line:rgba(255,255,255,.13);--muted:#a5a9bd;--white:#f6f7ff;--blue:#5b8dff;--violet:#a78bfa;--script:"Playwrite AU QLD","Segoe Script",cursive;--sans:"DM Sans",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:var(--sans);color:var(--white);background:radial-gradient(ellipse at 16% 8%,rgba(79,100,190,.22),transparent 35%),radial-gradient(ellipse at 85% 25%,rgba(126,74,178,.18),transparent 32%),linear-gradient(145deg,#0b0e1b,#111426 55%,#090b15);overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:360px;height:360px;border-radius:50%;filter:blur(90px);opacity:.16;pointer-events:none;z-index:-1}
+body:before{background:#456cff;top:45%;left:-220px}body:after{background:#9b65e8;right:-220px;top:8%}
+button,a{font:inherit}
+.page{width:min(100% - 32px,560px);margin:0 auto;padding:54px 0 28px}
+.profile{text-align:center}
+.avatar{width:94px;height:94px;margin:0 auto 19px;border-radius:50%;display:grid;place-items:center;font-size:48px;background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(255,255,255,.035));border:1px solid rgba(255,255,255,.24);box-shadow:0 12px 45px rgba(0,0,0,.28),0 0 34px rgba(91,141,255,.2),inset 0 1px rgba(255,255,255,.24);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+.name-row{display:flex;justify-content:center;align-items:center;gap:9px;flex-wrap:wrap}
+h1{font:500 clamp(27px,6vw,38px)/1.15 var(--script);position:relative;top:-1px;margin:0;letter-spacing:-1.4px;text-shadow:0 3px 24px rgba(145,157,255,.2)}
+.verified{position:relative;top:2px;width:23px;height:23px;flex:none;filter:drop-shadow(0 2px 7px rgba(224,174,65,.38));vertical-align:middle}
+.counts{display:flex;justify-content:center;align-items:center;gap:21px;margin:14px 0 25px;color:var(--muted);font-size:13px}
+.counts strong{color:#f4f5ff;font-size:15px;font-weight:700;margin-right:4px;font-variant-numeric:tabular-nums}
+.count-divider{height:23px;width:1px;background:rgba(255,255,255,.18)}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:5px;border:1px solid var(--line);border-radius:17px;background:rgba(255,255,255,.045);box-shadow:0 15px 40px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.08);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+.tab{position:relative;min-width:0;border:0;border-radius:12px;padding:12px 4px;color:#aeb3c9;background:transparent;font-size:clamp(10px,2.6vw,12px);font-weight:600;cursor:pointer;transition:color .25s,background .25s,box-shadow .25s}
+.tab[aria-selected=true]{color:#fff;background:linear-gradient(135deg,rgba(91,141,255,.28),rgba(167,139,250,.17));box-shadow:inset 0 0 0 1px rgba(165,184,255,.2),0 0 22px rgba(91,141,255,.12)}
+.rule{height:1px;margin:25px 2px 20px;background:linear-gradient(90deg,transparent,rgba(183,195,255,.24),rgba(160,140,255,.3),transparent)}
+.panel{display:none;animation:appear .35s ease both}.panel.active{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.links{display:grid;gap:11px}
+.social{--glow:91,141,255;position:relative;isolation:isolate;display:flex;align-items:center;gap:14px;min-height:61px;padding:12px 17px;border:1px solid rgba(255,255,255,.13);border-radius:17px;text-decoration:none;color:#f4f5ff;background:linear-gradient(115deg,rgba(255,255,255,.085),rgba(255,255,255,.035));box-shadow:0 9px 25px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.09);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s,background .25s}
+.social:before{content:"";position:absolute;z-index:-1;inset:-1px;background:radial-gradient(circle at var(--x,50%) var(--y,50%),rgba(var(--glow),.23),transparent 48%);opacity:0;transition:opacity .3s}
+.social:after{content:"";position:absolute;z-index:-1;top:-80%;left:-35%;width:28%;height:260%;transform:rotate(24deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.11),transparent);transition:left .55s ease}
+.social:hover{transform:translateY(-2px);border-color:rgba(173,190,255,.3);box-shadow:0 14px 30px rgba(0,0,0,.24),0 0 22px rgba(91,141,255,.1),inset 0 1px rgba(255,255,255,.14)}
+.social:hover:before,.social:active:before{opacity:1}.social:hover:after{left:115%}
+.social:active{transform:scale(.985);box-shadow:0 0 0 1px rgba(139,170,255,.25),0 0 27px rgba(91,141,255,.22)}
+.social.primary{border-color:rgba(111,153,255,.34);background:linear-gradient(110deg,rgba(73,116,230,.2),rgba(255,255,255,.045));box-shadow:0 12px 32px rgba(35,67,153,.18),inset 0 1px rgba(255,255,255,.16)}
+.social-icon{width:30px;height:30px;display:grid;place-items:center;flex:none;color:#e9edff}
+.social-icon svg{width:23px;height:23px;display:block}
+.social-label{font-size:14px;font-weight:600;letter-spacing:.1px}
+.arrow{margin-left:auto;color:#9ca6c7;font-size:19px;transition:transform .2s}.social:hover .arrow{transform:translateX(3px);color:#fff}
+.empty{padding:30px 22px;text-align:center;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.045);box-shadow:0 14px 34px rgba(0,0,0,.16),inset 0 1px rgba(255,255,255,.08);backdrop-filter:blur(20px)}
+.empty-icon{font-size:25px;margin-bottom:10px}.empty h2{font:500 22px var(--script);margin:0 0 8px}.empty p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+.info-card{padding:23px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.05);box-shadow:0 14px 34px rgba(0,0,0,.17),inset 0 1px rgba(255,255,255,.08);backdrop-filter:blur(20px)}
+.info-card h2{font:500 22px var(--script);margin:0 0 12px}.info-card p{margin:0;color:#c0c4d5;font-size:14px;line-height:1.85}
+footer{margin-top:29px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);text-align:center;color:#858ba4;font:400 13px var(--script)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,14px);opacity:0;pointer-events:none;padding:11px 16px;border:1px solid rgba(255,255,255,.16);border-radius:13px;background:rgba(20,24,43,.88);color:#f5f6ff;font-size:12px;box-shadow:0 12px 32px rgba(0,0,0,.35);backdrop-filter:blur(18px);transition:.25s;z-index:5;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:390px){.page{width:min(100% - 24px,560px);padding-top:38px}.tabs{gap:2px;padding:4px}.tab{padding:11px 2px}.social{min-height:58px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Protection Mode: UI deterrence only; browser developer tools cannot be locked by a webpage. */
+body, body *:not(input):not(textarea):not([contenteditable="true"]) {
+  -webkit-user-select: none;
+  user-select: none;
+}
+img, svg { -webkit-user-drag: none; user-drag: none; }
+.security-overlay {
+  position: fixed; inset: 0; z-index: 99999; display: none;
+  align-items: center; justify-content: center; padding: 22px;
+  background: rgba(5,7,17,.72); backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+.security-overlay.visible { display: flex; }
+.security-dialog {
+  width: min(100%, 390px); padding: 26px 23px; text-align: center;
+  border: 1px solid rgba(155,180,255,.28); border-radius: 22px;
+  background: linear-gradient(145deg,rgba(34,42,72,.96),rgba(15,18,34,.96));
+  box-shadow: 0 24px 80px rgba(0,0,0,.48),0 0 34px rgba(91,141,255,.15);
+}
+.security-symbol { font-size: 30px; margin-bottom: 12px; }
+.security-dialog h2 { margin: 0 0 10px; font: 500 22px var(--script); }
+.security-dialog p { margin: 0; color: #c0c6dc; font: 13px/1.7 var(--sans); }
+.security-close {
+  margin-top: 19px; padding: 10px 19px; border: 1px solid rgba(174,194,255,.3);
+  border-radius: 12px; color: white; font-weight: 600; cursor: pointer;
+  background: linear-gradient(120deg,rgba(79,123,235,.35),rgba(153,119,230,.22));
+}
+
 </style>
 </head>
 <body>
-<main class="panel">
-  <header class="header">
-    <div class="system"><div class="icon">🔧</div><span>SYSTEM NOTICE</span></div>
-    <div class="status">UNDER MAINTENANCE</div>
+<main class="page">
+  <header class="profile">
+    <div class="avatar" aria-label="Foto profil emoji sunglasses">😎</div>
+    <div class="name-row">
+      <h1>Hpy Ghandhis</h1>
+      <svg class="verified" viewBox="0 0 28 28" aria-label="Gold verified badge" role="img" title="Verified">
+        <defs>
+          <linearGradient id="goldBadge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0ad"/><stop offset=".42" stop-color="#e7bd58"/><stop offset="1" stop-color="#a96d16"/></linearGradient>
+        </defs>
+        <path d="M14 1.2 17.1 3l3.6-.2 1.7 3.1 3.1 1.7-.2 3.6 1.8 2.8-1.8 3.1.2 3.6-3.1 1.7-1.7 3.1-3.6-.2L14 27l-3.1-1.8-3.6.2-1.7-3.1-3.1-1.7.2-3.6L.9 14l1.8-3.1-.2-3.6 3.1-1.7 1.7-3.1 3.6.2L14 1.2Z" fill="url(#goldBadge)" stroke="#f8df98" stroke-width=".7" stroke-linejoin="round"/>
+        <path d="M14 4.1 16.5 5.5l2.9-.1 1.3 2.5 2.5 1.3-.1 2.9 1.4 1.9-1.4 2.5.1 2.9-2.5 1.3-1.3 2.5-2.9-.1L14 24.5l-2.5-1.4-2.9.1-1.3-2.5-2.5-1.3.1-2.9L3.5 14l1.4-2.5-.1-2.9 2.5-1.3 1.3-2.5 2.9.1L14 4.1Z" fill="none" stroke="#fff2c5" stroke-opacity=".7" stroke-width=".65"/>
+        <path d="m8.8 14.1 3.2 3.1 7.1-7.2" fill="none" stroke="#fff" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="counts" aria-label="Followers and following">
+      <span><strong id="followers">100,000</strong> Followers</span>
+      <span class="count-divider"></span>
+      <span><strong>1</strong> Following</span>
+    </div>
   </header>
-  <section>
-    <div class="emoji">🚧</div>
-    <h1>Hold up!</h1>
-    <h2>We're making things better.</h2>
-    <p class="description">This bio link is currently undergoing maintenance. We're working behind the scenes to bring you a smoother and better experience. ✨</p>
+
+  <nav class="tabs" role="tablist" aria-label="Website categories">
+    <button class="tab" role="tab" aria-selected="true" data-tab="links">Links</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="product">Product</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="merchandise">Merchandise</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="information">Information</button>
+  </nav>
+  <div class="rule"></div>
+
+  <section class="panel active" id="links" role="tabpanel">
+    <div class="links" id="socialLinks"></div>
   </section>
-  <div class="divider"></div>
-  <section>
-    <div class="back"><div class="back-icon">⏳</div><span>We'll be back soon!</span></div>
-    <p class="thanks">Thanks for your patience. Stay tuned! 🫶</p>
+  <section class="panel" id="product" role="tabpanel">
+    <div class="empty"><div class="empty-icon">✧</div><h2>Coming Soon</h2><p>Produk Pilihan Hpy Ghandhis Akan Di Tampilkan Di Sini</p></div>
   </section>
-  <footer class="footer">© HPY GHANDHIS</footer>
+  <section class="panel" id="merchandise" role="tabpanel">
+    <div class="empty"><div class="empty-icon">◇</div><h2>Merchandise Soon</h2><p>Merchandise Resmi Hpy Ghandhis Akan Hadir Di Sini</p></div>
+  </section>
+  <section class="panel" id="information" role="tabpanel">
+    <div class="info-card"><h2>About Hpy Ghandhis</h2><p>Selamat Datang Di Halaman Resmi Hpy Ghandhis Dan Temukan Berbagai Tautan,Komonitas Dan Informasi Melalui Halaman Resmi Ini Dan Kami Ucapkan Selamat Datang Buat Kamu Tersayang 😘</p></div>
+  </section>
+
+  <footer>© Hpy Ghandhis</footer>
 </main>
+
+<div class="security-overlay" id="securityOverlay" role="dialog" aria-modal="true" aria-labelledby="securityTitle">
+  <div class="security-dialog">
+    <div class="security-symbol">🔐</div>
+    <h2 id="securityTitle">Security Notice</h2>
+    <p id="securityMessage">Beberapa fitur inspeksi dibatasi untuk menjaga pengalaman website Hpy Ghandhis.</p>
+    <button class="security-close" id="securityClose" type="button">Saya Mengerti</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* GANTI URL DI BAWAH INI DENGAN TAUTAN RESMI MILIKMU.
+   Biarkan string kosong jika tautan belum tersedia.
+   Followers di sini adalah simulasi lokal per browser, bukan sinkronisasi lintas perangkat. */
+const LINKS = [
+  {name:"Join To Community",key:"community",url:"https://hpyghandhisofficial.github.io/community",primary:true,icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM20 8v6m3-3h-6"/></svg>'},
+  {name:"X",key:"x",url:"",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.4l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/></svg>'},
+  {name:"TikTok",key:"tiktok",url:"",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1a6.9 6.9 0 0 1-4.2-1.4v8.1a6.1 6.1 0 1 1-5.3-6v3.2a2.9 2.9 0 1 0 2.1 2.8V2.2h3.2c.2 2 1.8 3.6 4.2 3.8v3.2Z"/></svg>'},
+  {name:"Douyin",key:"douyin",url:"",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1a6.9 6.9 0 0 1-4.2-1.4v8.1a6.1 6.1 0 1 1-5.3-6v3.2a2.9 2.9 0 1 0 2.1 2.8V2.2h3.2c.2 2 1.8 3.6 4.2 3.8v3.2Z"/></svg>'},
+  {name:"Xiaohongshu",key:"xiaohongshu",url:"",icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2.5" y="4" width="19" height="16" rx="4"/><path d="M7 9h10M7 12h7M7 15h10"/></svg>'},
+  {name:"YouTube",key:"youtube",url:"",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.1a3 3 0 0 0-2.1-2.2C19 4.4 12 4.4 12 4.4s-7 0-8.9.5A3 3 0 0 0 1 7.1 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.9 3 3 0 0 0 2.1 2.2c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.2 31 31 0 0 0 .5-4.9 31 31 0 0 0-.5-4.9ZM9.7 15.4V8.6l5.9 3.4-5.9 3.4Z"/></svg>'},
+  {name:"Pinterest",key:"pinterest",url:"",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5a10.5 10.5 0 0 0-3.8 20.3c0-.8 0-1.8.2-2.7l1.4-5.9s-.4-.8-.4-2c0-1.9 1.1-3.3 2.5-3.3 1.2 0 1.8.9 1.8 2 0 1.2-.8 3-1.2 4.7-.4 1.4.7 2.5 2.1 2.5 2.5 0 4.4-2.7 4.4-6.6 0-3.4-2.4-5.8-5.9-5.8-4 0-6.4 3-6.4 6.2 0 1.2.5 2.6 1.1 3.3.1.2.2.4.1.7l-.4 1.5c-.1.5-.3.6-.8.4-1.8-.8-2.9-3.2-2.9-5.1 0-4.2 3-8.1 8.7-8.1 4.6 0 8.2 3.3 8.2 7.7 0 4.6-2.9 8.4-6.9 8.4-1.4 0-2.7-.8-3.1-1.7l-.9 3.4c-.3 1-.9 2-1.3 2.7A10.5 10.5 0 1 0 12 1.5Z"/></svg>'},
+  {name:"Facebook",key:"facebook",url:"",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-9h3l.5-3.5h-3.5V7.3c0-1 .3-1.7 1.8-1.7h1.9V2.5c-.3 0-1.5-.1-2.8-.1-2.8 0-4.7 1.7-4.7 4.9v2.2H6.5V13h3.2v9h3.8Z"/></svg>'},
+  {name:"Instagram",key:"instagram",url:"",icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>'},
+  {name:"Threads",key:"threads",url:"",icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M19.2 11.1c-.4-4.2-2.8-6.5-6.8-6.5-4.5 0-7.1 2.8-7.1 7.4 0 4.7 2.6 7.4 7 7.4 3.1 0 5.1-1.5 5.1-4 0-2-1.4-3.2-3.7-3.2-2 0-3.3.9-3.3 2.4 0 1.1.8 1.8 2 1.8 1.6 0 2.7-1.2 2.7-3.3 0-3.6-2.1-5.8-5.4-5.8"/></svg>'}
+];
+
+const list = document.getElementById("socialLinks");
+const toast = document.getElementById("toast");
+let toastTimer;
+function notify(message){
+  toast.textContent=message;toast.classList.add("show");
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove("show"),2400);
+}
+LINKS.forEach(item=>{
+  const a=document.createElement("a");
+  a.className="social"+(item.primary?" primary":"");
+  a.href=item.url||"#";
+  // Community selalu dibuka di tab baru, tanpa menggantikan halaman Bio Link.
+  if(item.key==="community"){
+    a.target="_blank";
+    a.rel="noopener noreferrer";
+  }
+  a.innerHTML=`<span class="social-icon" aria-hidden="true">${item.icon}</span><span class="social-label">${item.name}</span><span class="arrow" aria-hidden="true">›</span>`;
+  a.addEventListener("pointermove",e=>{
+    const r=a.getBoundingClientRect();a.style.setProperty("--x",(e.clientX-r.left)+"px");a.style.setProperty("--y",(e.clientY-r.top)+"px");
+  });
+  a.addEventListener("click",e=>{
+    if(!item.url){e.preventDefault();notify("Tautan "+item.name+" belum ditambahkan.");return;}
+    if(!/^https?:\/\//i.test(item.url)){e.preventDefault();notify("Gunakan tautan lengkap yang diawali https://");return;}
+    a.target="_blank";a.rel="noopener noreferrer";
+  });
+  list.appendChild(a);
+});
+
+document.querySelectorAll(".tab").forEach(tab=>{
+  tab.addEventListener("click",()=>{
+    document.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-selected",String(t===tab)));
+    document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id===tab.dataset.tab));
+  });
+});
+
+/* Counter bertahap lokal: mulai 100.000, +1 tiap 3–10 hari. Jadwal tersimpan agar reload tidak mengulang.
+   Data localStorage hanya berlaku pada browser/perangkat ini. */
+const STORAGE_KEY="hpy_ghandhis_followers_v2";
+const LEGACY_STORAGE_KEY="hpy_ghandhis_followers_v1";
+const DAY=86400000;
+const now=Date.now();
+let state;
+try{state=JSON.parse(localStorage.getItem(STORAGE_KEY)||"null")}catch(e){state=null}
+if(!state||!Number.isInteger(state.count)||state.count<100000||!Number.isFinite(state.nextAt)){
+  // Migrasi dari versi 30.000: pertahankan pertumbuhan sebelumnya dan jadwal berikutnya.
+  let legacy=null;
+  try{legacy=JSON.parse(localStorage.getItem(LEGACY_STORAGE_KEY)||"null")}catch(e){legacy=null}
+  if(legacy&&Number.isInteger(legacy.count)&&legacy.count>=30000&&Number.isFinite(legacy.nextAt)){
+    state={count:100000+(legacy.count-30000),nextAt:legacy.nextAt};
+  }else{
+    state={count:100000,nextAt:now+(3+Math.floor(Math.random()*8))*DAY};
+  }
+}
+if(now>=state.nextAt){
+  const elapsedPeriods=Math.floor((now-state.nextAt)/(3*DAY))+1;
+  state.count+=elapsedPeriods;
+  state.nextAt=now+(3+Math.floor(Math.random()*8))*DAY;
+}
+try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state))}catch(e){}
+document.getElementById("followers").textContent=state.count.toLocaleString("en-US");
+
+/* Protection Mode:
+   - Menghalangi beberapa shortcut umum dan menu klik kanan.
+   - Memberi peringatan jika shortcut inspeksi terdeteksi.
+   - Deteksi ukuran jendela hanya heuristik dan bisa salah mendeteksi.
+   Ini bukan pengunci DevTools; source website tetap dapat diakses oleh pemilik browser. */
+(() => {
+  const overlay = document.getElementById("securityOverlay");
+  const message = document.getElementById("securityMessage");
+  const close = document.getElementById("securityClose");
+  let lastNotice = 0;
+  let resizeTimer;
+
+  function warn(text) {
+    const now = Date.now();
+    if (now - lastNotice < 1800) return;
+    lastNotice = now;
+    message.textContent = text;
+    overlay.classList.add("visible");
+  }
+  function dismiss() { overlay.classList.remove("visible"); }
+  close.addEventListener("click", dismiss);
+  overlay.addEventListener("click", e => { if (e.target === overlay) dismiss(); });
+  document.addEventListener("keydown", e => {
+    const key = (e.key || "").toLowerCase();
+    const devtoolsShortcut =
+      key === "f12" ||
+      (e.ctrlKey && e.shiftKey && ["i","j","c"].includes(key)) ||
+      (e.metaKey && e.altKey && ["i","j","c"].includes(key));
+    const viewSource = (e.ctrlKey || e.metaKey) && key === "u";
+    const savePage = (e.ctrlKey || e.metaKey) && key === "s";
+    if (devtoolsShortcut) {
+      e.preventDefault();
+      warn("Shortcut Developer Tools terdeteksi. Mohon hormati perlindungan dan konten website Hpy Ghandhis.");
+    } else if (viewSource || savePage) {
+      e.preventDefault();
+      warn("Aksi tersebut dibatasi pada halaman ini. Terima kasih telah menghargai website Hpy Ghandhis.");
+    }
+  }, true);
+  document.addEventListener("contextmenu", e => {
+    e.preventDefault();
+    warn("Menu klik kanan dinonaktifkan pada website Hpy Ghandhis.");
+  }, true);
+  document.addEventListener("dragstart", e => {
+    if (e.target && (e.target.tagName === "IMG" || e.target.tagName === "SVG")) e.preventDefault();
+  }, true);
+
+  // Heuristik opsional: hanya menampilkan peringatan, tidak mengunci atau mengalihkan halaman.
+  // DevTools yang docked dapat mengubah ukuran viewport; panel browser lain juga bisa memicu false positive.
+  function checkViewport() {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      const widthGap = Math.abs(window.outerWidth - window.innerWidth);
+      const heightGap = Math.abs(window.outerHeight - window.innerHeight);
+      if (widthGap > 280 || heightGap > 220) {
+        warn("Perubahan ukuran jendela terdeteksi. Jika kamu sedang menggunakan Developer Tools, harap gunakan website secara wajar.");
+      }
+    }, 900);
+  }
+  window.addEventListener("resize", checkViewport, { passive: true });
+})();
+
+</script>
+
+/* Element integrity check:
+   Mendeteksi elemen penting yang hilang/disembunyikan oleh filter kosmetik.
+   Tidak mencoba menonaktifkan ekstensi atau memaksa elemen tampil kembali. */
+(() => {
+  const required = [
+    ["#followers", "angka followers"],
+    [".name-row", "nama dan lencana"],
+    [".tabs", "menu navigasi"],
+    ["#socialLinks", "daftar tautan"],
+    ["footer", "footer"]
+  ];
+  let noticeShown = false;
+  let checkQueued = false;
+
+  function checkImportantElements() {
+    checkQueued = false;
+    const missing = required.filter(([selector]) => {
+      const el = document.querySelector(selector);
+      if (!el) return true;
+      const style = getComputedStyle(el);
+      return style.display === "none" ||
+             style.visibility === "hidden" ||
+             el.getClientRects().length === 0;
+    });
+
+    if (missing.length && !noticeShown) {
+      noticeShown = true;
+      const toast = document.getElementById("toast");
+      if (toast) {
+        toast.textContent = "Sebagian elemen halaman tidak tampil. Periksa pengaturan pemblokir konten atau muat ulang halaman.";
+        toast.classList.add("show");
+        window.setTimeout(() => toast.classList.remove("show"), 5000);
+      }
+    } else if (!missing.length) {
+      noticeShown = false;
+    }
+  }
+
+  function queueCheck() {
+    if (checkQueued) return;
+    checkQueued = true;
+    window.setTimeout(checkImportantElements, 250);
+  }
+
+  window.addEventListener("load", () => {
+    window.setTimeout(checkImportantElements, 700);
+    const observer = new MutationObserver(queueCheck);
+    observer.observe(document.documentElement, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["class", "style", "hidden", "aria-hidden"]
+    });
+  }, { once: true });
+})();
+
 </body>
 </html>
