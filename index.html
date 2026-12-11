@@ -141,9 +141,9 @@ img, svg { -webkit-user-drag: none; user-drag: none; }
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-/* GANTI URL DI BAWAH INI DENGAN TAUTAN RESMI MILIKMU.
-   Biarkan string kosong jika tautan belum tersedia.
-   Followers di sini adalah simulasi lokal per browser, bukan sinkronisasi lintas perangkat. */
+/* Secured by Hpy Ghandhis Community.
+   Secured by Hpy Ghandhis Community.
+   Secured by Hpy Ghandhis Community. */
 const LINKS = [
   {name:"Join To Community",key:"community",url:"https://hpyghandhisofficial.github.io/community",primary:true,icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM20 8v6m3-3h-6"/></svg>'},
   {name:"X",key:"x",url:"",icon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.4l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/></svg>'},
@@ -192,8 +192,8 @@ document.querySelectorAll(".tab").forEach(tab=>{
   });
 });
 
-/* Counter bertahap lokal: mulai 100.000, +1 tiap 3–10 hari. Jadwal tersimpan agar reload tidak mengulang.
-   Data localStorage hanya berlaku pada browser/perangkat ini. */
+/* Secured by Hpy Ghandhis Community.
+   Secured by Hpy Ghandhis Community. */
 const STORAGE_KEY="hpy_ghandhis_followers_v2";
 const LEGACY_STORAGE_KEY="hpy_ghandhis_followers_v1";
 const DAY=86400000;
@@ -219,10 +219,10 @@ try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state))}catch(e){}
 document.getElementById("followers").textContent=state.count.toLocaleString("en-US");
 
 /* Protection Mode:
-   - Menghalangi beberapa shortcut umum dan menu klik kanan.
-   - Memberi peringatan jika shortcut inspeksi terdeteksi.
-   - Deteksi ukuran jendela hanya heuristik dan bisa salah mendeteksi.
-   Ini bukan pengunci DevTools; source website tetap dapat diakses oleh pemilik browser. */
+   - Secured by Hpy Ghandhis Community.
+   - Secured by Hpy Ghandhis Community.
+   - Secured by Hpy Ghandhis Community.
+   Secured by Hpy Ghandhis Community. */
 (() => {
   const overlay = document.getElementById("securityOverlay");
   const message = document.getElementById("securityMessage");
@@ -264,8 +264,8 @@ document.getElementById("followers").textContent=state.count.toLocaleString("en-
     if (e.target && (e.target.tagName === "IMG" || e.target.tagName === "SVG")) e.preventDefault();
   }, true);
 
-  // Heuristik opsional: hanya menampilkan peringatan, tidak mengunci atau mengalihkan halaman.
-  // DevTools yang docked dapat mengubah ukuran viewport; panel browser lain juga bisa memicu false positive.
+  // Secured by Hpy Ghandhis Community.
+  //Secured by Hpy Ghandhis Community.
   function checkViewport() {
     clearTimeout(resizeTimer);
     resizeTimer = setTimeout(() => {
